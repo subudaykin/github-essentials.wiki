@@ -1,0 +1,1 @@
+_All rights are reserved!!!_
